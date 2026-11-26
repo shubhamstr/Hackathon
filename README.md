@@ -31,6 +31,10 @@
 $ npm install
 ```
 
+## Arcjet
+
+The global Arcjet guard applies Shield in live mode and records bot detections in dry run mode. Set `ARCJET_KEY` in the process environment or in the root `.env` file. Do not commit the key. Use Node.js `>=22.21.0 <23` or `>=24.5.0`.
+
 ## Compile and run the project
 
 ```bash
