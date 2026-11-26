@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "skills": {
+    "architect": {
+      "source": "jsmastery-pro/skills",
+      "commit": "43b69e44c9ca905fe3a3418ccdf4102255e20d40",
+      "sourceType": "github",
+      "skillPath": "skills/architect/SKILL.md",
+      "computedHash": "1daa4e312fd487288aad638031e3a7ca9508adfa15f5cb38f38de2914e4f04fb"
+    },
+    "debug": {
+      "source": "jsmastery-pro/skills",
+      "commit": "43b69e44c9ca905fe3a3418ccdf4102255e20d40",
+      "sourceType": "github",
+      "skillPath": "skills/debug/SKILL.md",
+      "computedHash": "5a2c9cbcdec4647974882c46ab9d9efecc6d8ea4e3f32393632be8c1290ca904"
+    },
+    "develop": {
+      "source": "jsmastery-pro/skills",
+      "commit": "43b69e44c9ca905fe3a3418ccdf4102255e20d40",
+      "sourceType": "github",
+      "skillPath": "skills/develop/SKILL.md",
+      "computedHash": "3bf42d7f47d79a6a4c1fd9faab0a16d37e0b4e616d00de4f611db61063d40cd6"
+    }
+  }
+}
